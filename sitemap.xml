@@ -20,14 +20,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ready2perform.com/learn"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.ready2perform.com/fr/apprendre"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ready2perform.com/learn"/>
-    <lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+    <lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.ready2perform.com/fr/apprendre</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ready2perform.com/learn"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.ready2perform.com/fr/apprendre"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ready2perform.com/learn"/>
-    <lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+    <lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.ready2perform.com/learn/actiontypes-tennis-motor-signature</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ready2perform.com/learn/actiontypes-tennis-motor-signature"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ready2perform.com/fr/apprendre/actiontypes-tennis-signature-motrice"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ready2perform.com/learn/actiontypes-tennis-motor-signature"/>
+    <lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ready2perform.com/fr/apprendre/actiontypes-tennis-signature-motrice</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ready2perform.com/learn/actiontypes-tennis-motor-signature"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ready2perform.com/fr/apprendre/actiontypes-tennis-signature-motrice"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.ready2perform.com/learn/actiontypes-tennis-motor-signature"/>
+    <lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ready2perform.com/learn/stop-choking-tennis</loc>
